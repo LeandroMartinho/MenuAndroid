@@ -1,0 +1,5 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/context_editar" android:title="Editar Contato" />
+    <item android:id="@+id/context_deletar" android:title="Deletar Contato" />
+    <item android:id="@+id/context_compartilhar" android:title="Compartilhar Contato" />
+</menu>
